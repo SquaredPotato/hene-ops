@@ -43,6 +43,7 @@ customDNS:
     torrent.${PROD_DOMAIN}: "${LAN_REMOTE_DIRECT}"
     tui.${PROD_DOMAIN}: "${LAN_REMOTE_DIRECT}"
     prometheus.${PROD_DOMAIN}: "${LAN_REMOTE_DIRECT}"
+    prowlarr.${PROD_DOMAIN}: "${LAN_REMOTE_DIRECT}"
 
 prometheus:
   enable: true
