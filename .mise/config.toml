@@ -2,7 +2,7 @@
 JUST_UNSTABLE = "1"
 
 [tools]
-uv = "0.13.17"                        # required:template
+uv = "0.14.0"                        # required:template
 age = "1.4.0"
 cloudflared = "2026.12.2"
 flux2 = "2.10.2"
