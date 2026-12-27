@@ -4,6 +4,7 @@ kind: Kustomization
 resources:
   - ./helmrelease.yaml
   - ./grafanaDashboard.yaml
+  - ./secret.sops.yaml
 configMapGenerator:
   - name: blocky-config
     behavior: create
