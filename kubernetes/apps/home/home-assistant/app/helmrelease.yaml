@@ -87,7 +87,7 @@ spec:
         hostnames:
           - "home.${SECRET_DOMAIN}"
         parentRefs:
-          - name: external
+          - name: internal
             namespace: network
             sectionName: https
     persistence:
