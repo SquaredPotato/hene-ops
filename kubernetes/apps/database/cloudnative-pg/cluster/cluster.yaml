@@ -19,6 +19,12 @@ spec:
   superuserSecret:
     name: cloudnative-pg-secret
   postgresql:
+    # Commits wait for one replica. Writes only pause when both replicas are down
+    synchronous:
+      method: any
+      number: 1
+      dataDurability: required
+      failoverQuorum: true
     parameters:
       max_connections: "100"
       shared_buffers: 512MB
@@ -30,7 +36,7 @@ spec:
       enabled: true
       parameters:
         barmanObjectName: heneops
-        serverName: &currentCluster heneops-v1
+        serverName: &currentCluster heneops-v19
 ## Note: previousCluster needs to be set to the name of the previous
 ## cluster when recovering from an existing cnpg cluster
 #  bootstrap:
